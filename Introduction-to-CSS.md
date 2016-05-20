@@ -1,9 +1,6 @@
 Welcome to the UdemyCourse wiki!
-
-***
-
-
-### Box Model: 
+---
+Box Model: 
 * Content
 * Padding
 * Border
